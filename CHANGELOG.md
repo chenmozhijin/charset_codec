@@ -1,3 +1,8 @@
+## 0.1.2
+
+- Allow newer 2.x versions of the Dart build-hook package, including
+  hooks 2.2.0 used by newer SQLite releases.
+
 ## 0.1.1
 
 - Corrected validation API documentation to match the `false` result for
