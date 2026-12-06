@@ -127,6 +127,11 @@ jobs:
       - if: matrix.platform == 'android'
         uses: android-actions/setup-android@v4
       - run: flutter create --platforms=${{ matrix.platform }} --project-name charset_codec_mobile .
+      # 复用 Gradle 下载的依赖，减少 Android 作业触发 Maven 限流的概率。
+      - if: matrix.platform == 'android'
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-provider: basic
       - run: flutter pub get
       - run: flutter analyze lib test/charset_codec_smoke.dart
       - run: flutter test test/charset_codec_smoke.dart

@@ -2,6 +2,7 @@
 
 - Allow newer 2.x versions of the Dart build-hook package, including
   hooks 2.2.0 used by newer SQLite releases.
+- Support both code_assets 1.2.1 and newer compatible 1.x and 2.x releases.
 
 ## 0.1.1
 
